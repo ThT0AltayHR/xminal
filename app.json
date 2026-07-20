@@ -1,0 +1,18 @@
+{
+  "expo": {
+    "name": "Xminal",
+    "slug": "xminal",
+    "version": "0.118.0",
+    "platforms": [
+      "android"
+    ],
+    "android": {
+      "package": "com.termux"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "390fbdf8-bba5-4071-9ee1-48739b342be4"
+      }
+    }
+  }
+}
